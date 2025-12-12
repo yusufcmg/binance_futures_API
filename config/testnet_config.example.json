@@ -1,0 +1,15 @@
+{
+    "api_credentials": {
+        "api_key": "YOUR_TESTNET_API_KEY_HERE",
+        "secret_key": "YOUR_TESTNET_SECRET_KEY_HERE"
+    },
+    "testnet_config": {
+        "api_url": "https://testnet.binancefuture.com/fapi",
+        "ws_url": "wss://stream.binancefuture.com"
+    },
+    "logging": {
+        "level": "INFO",
+        "file_output": true,
+        "log_dir": "logs"
+    }
+}

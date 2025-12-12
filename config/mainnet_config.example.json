@@ -1,0 +1,15 @@
+{
+    "api_credentials": {
+        "api_key": "YOUR_MAINNET_API_KEY_HERE",
+        "secret_key": "YOUR_MAINNET_SECRET_KEY_HERE"
+    },
+    "testnet_config": {
+        "api_url": "https://fapi.binance.com/fapi",
+        "ws_url": "wss://fstream.binance.com"
+    },
+    "logging": {
+        "level": "INFO",
+        "file_output": true,
+        "log_dir": "logs"
+    }
+}
